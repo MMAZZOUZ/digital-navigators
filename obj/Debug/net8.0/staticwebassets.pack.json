@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\bin\\Debug\\net8.0\\wwwroot\\_framework\\blazor.webassembly.js",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\obj\\Debug\\net8.0\\compressed\\rm1hz516ui.gz",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js.gz"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\obj\\Debug\\net8.0\\scopedcss\\bundle\\DigitalNavigators.styles.css",
+      "PackagePath": "staticwebassets\\DigitalNavigators.styles.css"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\icon-192.png",
+      "PackagePath": "staticwebassets\\icon-192.png"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\sample-data\\weather.json",
+      "PackagePath": "staticwebassets\\sample-data\\weather.json"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DigitalNavigators.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.DigitalNavigators.props",
+      "PackagePath": "build\\DigitalNavigators.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.DigitalNavigators.props",
+      "PackagePath": "buildMultiTargeting\\DigitalNavigators.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.DigitalNavigators.props",
+      "PackagePath": "buildTransitive\\DigitalNavigators.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
