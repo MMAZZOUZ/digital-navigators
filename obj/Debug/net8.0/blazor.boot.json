@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "DigitalNavigators",
   "resources": {
-    "hash": "sha256-t303TtG1HHuyy/S15BDZdkBpym6bexsRWsGLAd6Nv8c=",
+    "hash": "sha256-e3NHG/Zz6w/H5ZebvaGuj/mWEpuSOIyGBWVQ3n9LslU=",
     "jsModuleNative": {
       "dotnet.native.8.0.25.u6fdj4n5p9.js": "sha256-A16ka545FHaB+QXjyJ4exXh7XpBAAIFnX8YkC4xAng8="
     },
@@ -208,10 +208,10 @@
       "mscorlib.wasm": "sha256-ovgR6YJeXMcsAhvGJVdyjhD5pU34EEAc0BGQYTUAyNk=",
       "netstandard.wasm": "sha256-90+pPOP/3NxK0buBFJlcvDw0r6Nk/i3+oM9dt2x+LPM=",
       "System.Private.CoreLib.wasm": "sha256-IXKG8p3ppN4zPjJOxht5wSXCcbFNPH6InVm7fsThBPI=",
-      "DigitalNavigators.wasm": "sha256-5ipnmZxUY0Me/XSSVFuqVgU+EVxnzYBnR9pBOtwPOgo="
+      "DigitalNavigators.wasm": "sha256-n8kkGuRtBicvHbovoEwcrX17RuSwwco37e+gloKInIw="
     },
     "pdb": {
-      "DigitalNavigators.pdb": "sha256-OMhxKWxq7E23aijuRFhEScOq9YywTNomWHjv0+ENU0Q="
+      "DigitalNavigators.pdb": "sha256-n2if1z8MvNoE4keCQkiIjxBGaUeMgVqIeNqj1dKEsqI="
     }
   },
   "cacheBootResources": true,

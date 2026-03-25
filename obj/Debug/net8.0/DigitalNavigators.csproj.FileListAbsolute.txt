@@ -1029,3 +1029,4 @@ C:\c.projects\DigitalNavigators\obj\Debug\net8.0\DigitalNavigators.dll
 C:\c.projects\DigitalNavigators\obj\Debug\net8.0\refint\DigitalNavigators.dll
 C:\c.projects\DigitalNavigators\obj\Debug\net8.0\DigitalNavigators.pdb
 C:\c.projects\DigitalNavigators\obj\Debug\net8.0\ref\DigitalNavigators.dll
+C:\c.projects\DigitalNavigators\obj\Debug\net8.0\DigitalNavigators.sourcelink.json

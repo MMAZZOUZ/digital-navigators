@@ -37,6 +37,18 @@
       "PackagePath": "staticwebassets\\index.html"
     },
     {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\logo.png",
+      "PackagePath": "staticwebassets\\logo.png"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\logoo.png",
+      "PackagePath": "staticwebassets\\logoo.png"
+    },
+    {
+      "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\logooo.png",
+      "PackagePath": "staticwebassets\\logooo.png"
+    },
+    {
       "Id": "C:\\c.projects\\DigitalNavigators\\wwwroot\\sample-data\\weather.json",
       "PackagePath": "staticwebassets\\sample-data\\weather.json"
     },

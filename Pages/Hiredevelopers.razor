@@ -1,0 +1,115 @@
+@page "/hire-developers"
+
+<div class="min-h-screen bg-slate-900 text-slate-200 py-24 px-4 sm:px-6 lg:px-8 font-sans relative">
+    
+    <div class="max-w-7xl mx-auto text-center mb-16">
+        <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Meet Our <span class="text-[#3b82f6]">Experts</span></h1>
+        <p class="text-lg text-slate-400 max-w-2xl mx-auto">
+            Discover our top talent and connect directly to kickstart your next project.
+        </p>
+    </div>
+
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-8 transition duration-300 hover:border-[#3b82f6] hover:shadow-lg hover:shadow-blue-900/20">
+            <div class="flex items-center space-x-4 mb-6">
+                <div class="h-16 w-16 rounded-full bg-slate-700 flex items-center justify-center text-2xl font-bold text-[#3b82f6]">CM</div>
+                <div>
+                    <h2 class="text-2xl font-bold text-white">Chaimae Mazzouz</h2>
+                    <p class="text-[#3b82f6] font-medium">Senior Developer</p>
+                </div>
+            </div>
+            <p class="text-slate-400 mb-8 line-clamp-3">
+                Specialized in software development and web solutions. Proven experience in building fast, scalable applications...
+            </p>
+            <div class="flex space-x-4">
+                <button @onclick='() => OpenModal("Chaimae Mazzouz", "Senior Developer", "Experienced Senior Developer with a strong background in building complex systems and leading technical teams. Passionate about clean code and scalable architecture.")' class="flex-1 bg-slate-700 hover:bg-slate-600 text-white font-medium py-2 px-4 rounded-lg transition-colors">
+                    Read Full CV
+                </button>
+                <a href="#" target="_blank" class="flex-1 bg-[#0a66c2] hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg text-center transition-colors">
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+
+        <div class="bg-slate-800/50 border border-slate-700 rounded-xl p-8 transition duration-300 hover:border-[#3b82f6] hover:shadow-lg hover:shadow-blue-900/20">
+            <div class="flex items-center space-x-4 mb-6">
+                <div class="h-16 w-16 rounded-full bg-slate-700 flex items-center justify-center text-2xl font-bold text-[#3b82f6]">IB</div>
+                <div>
+                    <h2 class="text-2xl font-bold text-white">Issam Boutissante</h2>
+                    <p class="text-[#3b82f6] font-medium">Senior Developer</p>
+                </div>
+            </div>
+            <p class="text-slate-400 mb-8 line-clamp-3">
+                Highly skilled software developer with extensive experience in designing and building complex, scalable systems, focusing on clean code and efficient solutions...
+            </p>
+            <div class="flex space-x-4">
+                <button @onclick='() => OpenModal("Issam Boutissante", "Senior Developer", "Senior Developer dedicated to crafting robust software architectures. Strong focus on backend development, system optimization, and delivering high-quality, maintainable code.")' class="flex-1 bg-slate-700 hover:bg-slate-600 text-white font-medium py-2 px-4 rounded-lg transition-colors">
+                    Read Full CV
+                </button>
+                <a href="#" target="_blank" class="flex-1 bg-[#0a66c2] hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg text-center transition-colors">
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    @if (isModalOpen)
+    {
+        <div class="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+            <div class="bg-slate-800 border border-slate-600 rounded-2xl w-full max-w-2xl p-8 shadow-2xl relative">
+                <button @onclick="CloseModal" class="absolute top-4 right-4 text-slate-400 hover:text-white transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+
+                <div class="mb-6">
+                    <h2 class="text-3xl font-bold text-white mb-2">@modalName</h2>
+                    <p class="text-[#3b82f6] text-xl font-medium">@modalRole</p>
+                </div>
+                
+                <div class="prose prose-invert max-w-none text-slate-300">
+                    <h3 class="text-white font-semibold text-lg mb-2">About:</h3>
+                    <p class="mb-4">@modalDescription</p>
+                    
+                    <h3 class="text-white font-semibold text-lg mb-2">Core Skills:</h3>
+                    <ul class="list-disc pl-5 mb-4 text-slate-400">
+                        <li>C# / .NET & Blazor</li>
+                        <li>Web Development (HTML, Tailwind CSS)</li>
+                        <li>Database Design & Management</li>
+                        <li>Problem Solving & Algorithms</li>
+                    </ul>
+                </div>
+                
+                <div class="mt-8 flex justify-end">
+                    <button @onclick="CloseModal" class="bg-slate-700 hover:bg-slate-600 text-white py-2 px-6 rounded-lg transition-colors">
+                        Close CV
+                    </button>
+                </div>
+            </div>
+        </div>
+    }
+
+</div>
+
+@code {
+    private bool isModalOpen = false;
+    private string modalName = "";
+    private string modalRole = "";
+    private string modalDescription = "";
+
+    private void OpenModal(string name, string role, string description)
+    {
+        modalName = name;
+        modalRole = role;
+        modalDescription = description;
+        isModalOpen = true;
+    }
+
+    private void CloseModal()
+    {
+        isModalOpen = false;
+    }
+}
