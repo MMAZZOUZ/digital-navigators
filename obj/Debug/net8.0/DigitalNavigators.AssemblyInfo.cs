@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DigitalNavigators")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+450df839cceede8c050781bc2fa69e518158cbe1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb3b12024565269f4da3dd7a4e84ffc0e41cf8b1")]
 [assembly: System.Reflection.AssemblyProductAttribute("DigitalNavigators")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DigitalNavigators")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
